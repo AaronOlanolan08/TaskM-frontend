@@ -10,7 +10,7 @@ export type PublicUser = {
 };
 
 export const api = axios.create({
-  baseURL: "/api",
+  baseURL: (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, "") || "/api",
   withCredentials: true,
   headers: { "Content-Type": "application/json" },
 });

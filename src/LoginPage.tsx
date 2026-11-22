@@ -155,16 +155,6 @@ function LoginPage() {
               {isSubmitting ? "Signing in..." : "Sign in"} {!isSubmitting && <ArrowRight size={16} />}
             </button>
           </form>
-
-          {/* <div className="login-divider"><span>OR</span></div>
-          <button
-            className="google-login"
-            onClick={() => window.location.assign("/api/auth/google")}
-            type="button"
-          >
-            <GoogleMark /> Continue with Google
-          </button> */}
-
           <p className="login-help">
             Need an account? <Link to="/register">Create one</Link>
           </p>
@@ -175,17 +165,6 @@ function LoginPage() {
         </footer>
       </section>
     </main>
-  );
-}
-
-function GoogleMark() {
-  return (
-    <svg aria-hidden="true" className="google-mark" viewBox="0 0 18 18">
-      <path fill="#4285F4" d="M17.64 9.205c0-.638-.057-1.252-.164-1.841H9v3.481h4.844a4.14 4.14 0 0 1-1.798 2.716v2.258h2.91c1.704-1.57 2.684-3.88 2.684-6.614Z" />
-      <path fill="#34A853" d="M9 18c2.43 0 4.468-.806 5.956-2.181l-2.91-2.258c-.806.54-1.836.86-3.046.86-2.344 0-4.33-1.582-5.04-3.71H.951v2.332A9 9 0 0 0 9 18Z" />
-      <path fill="#FBBC05" d="M3.96 10.71A5.41 5.41 0 0 1 3.68 9c0-.593.102-1.17.28-1.71V4.958H.951A9 9 0 0 0 0 9c0 1.452.347 2.827.951 4.043L3.96 10.71Z" />
-      <path fill="#EA4335" d="M9 3.58c1.322 0 2.508.454 3.443 1.346l2.582-2.582C13.464.892 11.426 0 9 0A9 9 0 0 0 .951 4.958L3.96 7.29C4.67 5.162 6.656 3.58 9 3.58Z" />
-    </svg>
   );
 }
 

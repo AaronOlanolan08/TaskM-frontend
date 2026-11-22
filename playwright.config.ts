@@ -27,18 +27,10 @@ export default defineConfig({
       use: { ...devices["Desktop Safari"] },
     },
   ],
-  webServer: [
-    {
-      command: "npm run server:dev",
-      url: "http://127.0.0.1:3001/api/health",
-      reuseExistingServer: !process.env.CI,
-      timeout: 60_000,
-    },
-    {
-      command: "npm run dev -- --host 127.0.0.1",
-      url: baseURL,
-      reuseExistingServer: !process.env.CI,
-      timeout: 60_000,
-    },
-  ],
+  webServer: {
+    command: "npm run dev -- --host 127.0.0.1",
+    url: baseURL,
+    reuseExistingServer: !process.env.CI,
+    timeout: 60_000,
+  },
 });
