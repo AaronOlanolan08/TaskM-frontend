@@ -156,14 +156,14 @@ function LoginPage() {
             </button>
           </form>
 
-          <div className="login-divider"><span>OR</span></div>
+          {/* <div className="login-divider"><span>OR</span></div>
           <button
             className="google-login"
             onClick={() => window.location.assign("/api/auth/google")}
             type="button"
           >
             <GoogleMark /> Continue with Google
-          </button>
+          </button> */}
 
           <p className="login-help">
             Need an account? <Link to="/register">Create one</Link>
